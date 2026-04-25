@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>THE BARBER</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="estiloss.css" rel="stylesheet" type="text/css"/>
+<link rel="stylesheet" href="cssbarberweb.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+<h2>💈 THE BARBER</h2>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#servicios">Servicios</a>
+<a href="#horarios">Horarios</a>
+<a href="#galeria">Galería</a>
+<a href="#reservas">Reservas</a>
+<a href="#reclamos">Reclamos</a>
+<a href="#sugerencias">Sugerencias</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</header>
+
+<section id="inicio">
+<div class="overlay">
+<h1>LA MEJOR BARBERÍA DE PUENTE PIEDRA</h1>
+<p>Estilo, elegancia y cortes de alto nivel</p>
+<a href="#reservas" class="btn">Reservar Ahora</a>
+</div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+<h2>NUESTROS SERVICIOS</h2>
+
+<div class="tabla-container">
+<table class="tabla-pro">
+
+<thead>
+<tr>
+<th>Servicio</th>
+<th>Descripción</th>
+<th>Duración</th>
+<th>Precio</th>
+<th>Reservar</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Corte Clásico</td>
+<td>Estilo elegante y tradicional</td>
+<td>30 min</td>
+<td>S/15</td>
+<td><button onclick="reservar('Corte Clásico')">Reservar</button></td>
+</tr>
+
+<tr>
+<td>Fade Moderno</td>
+<td>Degradado moderno profesional</td>
+<td>40 min</td>
+<td>S/20</td>
+<td><button onclick="reservar('Fade Moderno')">Reservar</button></td>
+</tr>
+
+<tr>
+<td>Barba Premium</td>
+<td>Perfilado y acabado profesional</td>
+<td>20 min</td>
+<td>S/10</td>
+<td><button onclick="reservar('Barba Premium')">Reservar</button></td>
+</tr>
+
+<tr>
+<td>Corte + Barba</td>
+<td>Servicio completo de barbería</td>
+<td>60 min</td>
+<td>S/25</td>
+<td><button onclick="reservar('Corte + Barba')">Reservar</button></td>
+</tr>
+
+<tr>
+<td>Otros cortes</td>
+<td>Escolar, urbano, diseños personalizados</td>
+<td>30 - 50 min</td>
+<td>Desde S/15</td>
+<td><button onclick="reservar('Otros cortes')">Reservar</button></td>
+</tr>
+
+</tbody>
+</table>
+</div>
+</section>
+
+<!-- HORARIOS -->
+<section id="horarios">
+<h2>Horarios</h2>
+
+<table class="tabla-pro">
+
+<thead>
+<tr>
+<th>Día</th>
+<th>Horario</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Lunes - Viernes</td>
+<td>9am - 9pm</td>
+</tr>
+
+<tr>
+<td>Sábado</td>
+<td>10am - 10pm</td>
+</tr>
+
+<tr>
+<td>Domingo</td>
+<td>Cerrado</td>
+</tr>
+</tbody>
+
+</table>
+
+</section>
+
+<!-- GALERÍA -->
+<section id="galeria">
+<h2>Galería</h2>
+<div class="videos">
+<iframe src="https://www.youtube.com/embed/VfP9lfXe--s" allowfullscreen></iframe>
+<iframe src="https://www.youtube.com/embed/k8VbOGJqX4s" allowfullscreen></iframe>
+</div>
+</section>
+
+<!-- RESERVAS -->
+<section id="reservas">
+<h2>Reserva</h2>
+<div class="form-card">
+<form id="formReserva">
+<input type="text" id="nombre" placeholder="Nombre" required>
+<input type="tel" id="telefono" placeholder="Teléfono" required>
+<input type="date" id="fecha" required>
+<input type="time" id="hora" required>
+<button>Reservar</button>
+</form>
+</div>
+</section>
+
+<section id="reclamos">
+<h2>Reclamos</h2>
+<div class="form-card">
+<form>
+<input type="text" placeholder="Nombre">
+<textarea placeholder="Reclamo"></textarea>
+<button>Enviar</button>
+</form>
+</div>
+</section>
+
+<section id="sugerencias">
+<h2>Sugerencias</h2>
+<div class="form-card">
+<form>
+<input type="text" placeholder="Nombre">
+<textarea placeholder="Sugerencia"></textarea>
+<button>Enviar</button>
+</form>
+</div>
+</section>
+
+<section id="contacto">
+<h2>Contacto</h2>
+
+<p>📍 Puente Piedra - Lima</p>
+<p>📞 981340253</p>
+
+<a href="https://maps.app.goo.gl/uxHprj3u9WZZF87u6" target="_blank" class="btn">
+📍 Ver ubicación en Google Maps
+</a>
+
+</section>
+
+<footer>
+<p>@thebarber.pe</p>
+<p>© 2026</p>
+</footer>
+
+<a href="https://wa.me/51981340253?text=Hola quiero reservar" class="whatsapp">
+<img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+</a>
+
+<script>
+function reservar(servicio){
+document.getElementById("reservas").scrollIntoView();
+alert("Seleccionaste: " + servicio);
+}
+
+document.getElementById("formReserva").addEventListener("submit", function(e){
+e.preventDefault();
+let n=nombre.value,t=telefono.value,f=fecha.value,h=hora.value;
+window.open(`https://wa.me/51981340253?text=Reserva:%0A${n}%0A${t}%0A${f}%0A${h}`);
+});
+</script>
+
+</body>
+</html>
